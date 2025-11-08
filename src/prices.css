@@ -1,0 +1,187 @@
+/* Magicleon Pricing Section — същия стил като останалите секции */
+
+:root {
+  --brand-dark: #F1F5F9;
+  --accent: #F1F5F9;
+  --bg-light: #0A1831;
+  --text-muted: #F1F5F9;
+  --card-bg: #273a5a;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Секция */
+.pricing-section {
+  background-color: var(--bg-light);
+  color: var(--brand-dark);
+  padding: 80px 5%;
+  font-family: "Inter", sans-serif;
+}
+
+.price .amount {
+  white-space: nowrap;
+}
+
+/* Constrain and center the services container */
+#services .container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.pricing-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  color: var(--brand-dark);
+  margin-bottom: 12px;
+}
+
+.lead {
+  text-align: center;
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+/* Грид */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  justify-content: center;
+}
+
+/* Карти */
+.price-card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  padding: 28px;
+  border: 1px solid rgba(10, 25, 49, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.price-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 184, 217, 0.1);
+}
+
+/* Заглавия в картите */
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 18px;
+  border-bottom: 2px solid var(--accent);
+  display: inline-block;
+  padding-bottom: 4px;
+}
+
+/* Ценови редове */
+.price-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.price-list li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background-color: rgba(0, 184, 217, 0.04);
+  border: 1px solid rgba(0, 184, 217, 0.07);
+  text-align: left;
+}
+
+.label {
+  color: var(--brand-dark);
+  font-size: 0.95rem;
+}
+
+.price {
+  color: var(--brand-dark);
+  font-weight: 700;
+  font-size: 1rem;
+  text-align: left;
+}
+
+/* Бележка */
+.note {
+  margin-top: 16px;
+  background: rgba(0, 184, 217, 0.05);
+  border-left: 4px solid var(--accent);
+  padding: 12px 14px;
+  border-radius: 8px;
+  color: var(--brand-dark);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.note-services-info {
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+/* Footer */
+.pricing-foot {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.pricing-foot a {
+  color: var(--accent);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.pricing-foot a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .pricing-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .pricing-section {
+    padding: 60px 20px;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+
+  .pricing-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card-title {
+    font-size: 1.1rem;
+  }
+
+  .price-list li {
+    align-items: flex-start;
+  }
+
+  .price {
+    margin-top: 4px;
+  }
+}
